@@ -1,0 +1,26 @@
+{
+  "title": "The Little Prince - Chapter 1",
+  "titleChinese": "小王子 - 第一章",
+  "sentences": [
+    {
+      "english": "Once when I was six years old I saw a magnificent picture in a book.",
+      "chinese": "当我六岁的时候,我在一本书中看到了一幅精美的图画。",
+      "markedWords": ["magnificent", "picture"]
+    },
+    {
+      "english": "It was a picture of a boa constrictor swallowing an animal.",
+      "chinese": "那是一幅蟒蛇正在吞食一只动物的图画。",
+      "markedWords": ["boa constrictor", "swallowing"]
+    },
+    {
+      "english": "I pondered deeply over the adventures of the jungle.",
+      "chinese": "我对丛林中的冒险经历进行了深思。",
+      "markedWords": ["pondered", "adventures", "jungle"]
+    },
+    {
+      "english": "After some work with a colored pencil I succeeded in making my first drawing.",
+      "chinese": "用彩色铅笔工作了一段时间后,我成功地完成了我的第一幅画。",
+      "markedWords": ["succeeded", "drawing"]
+    }
+  ]
+}

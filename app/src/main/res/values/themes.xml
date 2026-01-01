@@ -1,0 +1,8 @@
+<!-- app/src/main/res/values/themes.xml -->
+<resources>
+    <style name="Theme.OfflineReader" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">#2196F3</item>
+        <item name="colorPrimaryDark">#1976D2</item>
+        <item name="colorAccent">#FF4081</item>
+    </style>
+</resources>

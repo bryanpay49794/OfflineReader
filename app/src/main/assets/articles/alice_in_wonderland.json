@@ -1,0 +1,21 @@
+{
+  "title": "Alice in Wonderland - Opening",
+  "titleChinese": "爱丽丝梦游仙境 - 开篇",
+  "sentences": [
+    {
+      "english": "Alice was beginning to get very tired of sitting by her sister on the bank.",
+      "chinese": "爱丽丝开始对和姐姐一起坐在河岸上感到非常厌倦。",
+      "markedWords": ["tired", "bank"]
+    },
+    {
+      "english": "She had nothing to do and was getting bored.",
+      "chinese": "她无事可做,正变得越来越无聊。",
+      "markedWords": ["bored"]
+    },
+    {
+      "english": "Suddenly a white rabbit with pink eyes ran close by her.",
+      "chinese": "突然,一只粉红色眼睛的白兔从她身边跑过。",
+      "markedWords": ["suddenly", "rabbit"]
+    }
+  ]
+}
